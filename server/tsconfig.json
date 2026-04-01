@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES5",
+    "strict": true,
+    "outFile": "./build/index.js",
+    "typeRoots": ["./node_modules"],
+    "skipLibCheck": true,
+    "lib": ["ES5"]
+  },
+  "files": [
+    "./src/types.ts",
+    "./src/utils.ts",
+    "./src/match_handler.ts",
+    "./src/match_rpc.ts",
+    "./src/leaderboard.ts",
+    "./src/main.ts"
+  ]
+}
